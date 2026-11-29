@@ -37,6 +37,7 @@ jobs:
               'Twenty Winters',
               'The Bell That Rang Twice',
               'Velstraven',
+              'The Unwelcoming',
             ];
             const body = context.payload.issue.body || '';
 

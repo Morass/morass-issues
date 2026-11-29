@@ -13,6 +13,7 @@ Public issue tracker for **every** [Morass Games](https://morass.github.io/) tit
 | Bressnath | [wiki](https://morassgames.com/wiki/bressnath/) | [store](https://store.steampowered.com/app/5268700/) |
 | Krevholt | [wiki](https://morassgames.com/wiki/krevholt/) | [store](https://store.steampowered.com/app/5270210/) |
 | Scripts of Power | [wiki](https://morassgames.com/wiki/scripts-of-power/) | [store](https://store.steampowered.com/app/5515170/) |
+| The Unwelcoming | [itch.io](https://morassgames.itch.io/the-unwelcoming) | — |
 
 The games' source code lives in private repositories. This repo exists only so anyone
 can file a report without needing source access.
