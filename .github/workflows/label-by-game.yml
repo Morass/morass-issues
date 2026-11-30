@@ -38,6 +38,7 @@ jobs:
               'The Bell That Rang Twice',
               'Velstraven',
               'The Unwelcoming',
+              'One Button Mage',
             ];
             const body = context.payload.issue.body || '';
 
