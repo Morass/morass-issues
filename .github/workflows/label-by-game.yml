@@ -47,6 +47,15 @@ jobs:
             const answer = m ? m[1].trim() : '';
             const game = GAMES.find(g => g === answer);
 
+            // Owner rq #80: The Art of Wipe issues also carry a plain slug label.
+            const SLUG_LABELS = { 'The Art of Wipe': 'the-art-of-wipe' };
+            const slugLabel = SLUG_LABELS[answer];
+            if (slugLabel && !context.payload.issue.labels.some(l => l.name === slugLabel)) {
+              await github.rest.issues.addLabels({
+                ...context.repo, issue_number: context.issue.number, labels: [slugLabel],
+              });
+            }
+
             const wanted = game ? `game: ${game}` : null;
             const current = context.payload.issue.labels.map(l => l.name);
             const stale = current.filter(n => n.startsWith('game: ') && n !== wanted);
